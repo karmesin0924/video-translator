@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Commit Trimmer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>GitHub Commit Trimmer</h1>
+      <p>
+        Enter your commit message below. Leading spaces will be automatically
+        trimmed.
+      </p>
+
+      <div class="input-section">
+        <label for="commitInput">Commit Message (with leading spaces):</label>
+        <textarea
+          id="commitInput"
+          rows="10"
+          placeholder="Paste your commit message here..."></textarea>
+      </div>
+
+      <div class="output-section">
+        <label for="commitOutput">Trimmed Commit Message:</label>
+        <textarea id="commitOutput" rows="10" readonly></textarea>
+        <div class="buttons">
+          <button id="copyButton">Copy</button>
+          <button id="resetButton">Reset</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
